@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://acier-tecnologia.github.io/sitemap.xml

@@ -4,51 +4,402 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Acier Tecnologia</title>
-<meta name="description" content="Acier Tecnologia: software simples, feito para durar.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2222%22%20fill%3D%22%2317191B%22/%3E%3Cg%20transform%3D%22translate%2818%2C18%29%20scale%280.7%29%22%3E%3Cpolygon%20points%3D%2249.00%2C10.00%2071.00%2C10.00%2087.77%2C51.00%2032.23%2C51.00%22%20fill%3D%22%23F2F3F3%22/%3E%3Cpolygon%20points%3D%2229.36%2C58.00%2090.64%2C58.00%2095.55%2C70.00%2024.45%2C70.00%22%20fill%3D%22%23E4572E%22/%3E%3Cpolygon%20points%3D%2221.59%2C77.00%2098.41%2C77.00%20111.91%2C110.00%2089.00%2C110.00%2079.20%2C86.00%2040.80%2C86.00%2031.00%2C110.00%208.09%2C110.00%22%20fill%3D%22%23F2F3F3%22/%3E%3C/g%3E%3C/svg%3E">
+<meta name="claude:search" content="Site institucional da Acier Tecnologia, estúdio independente de software. Apresenta o app de treinos Meu Ritmo, um robô de negociação em testes e o contato da marca. Visual em grafite, aço e laranja brasa, com o símbolo da marca em metal e a tela do app desenhada num celular.">
+<meta name="description" content="Acier Tecnologia é um estúdio independente de software. Faz aplicativos simples, feitos para durar e que respeitam os dados de quem usa, como o Meu Ritmo, app de treinos para Android.">
+<link rel="canonical" href="https://acier-tecnologia.github.io/">
+<meta name="theme-color" content="#17191B">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Acier Tecnologia">
+<meta property="og:title" content="Acier Tecnologia · Software simples, feito para durar">
+<meta property="og:description" content="Estúdio independente de software. Aplicativos que resolvem uma coisa bem feita e respeitam os seus dados.">
+<meta property="og:url" content="https://acier-tecnologia.github.io/">
+<meta property="og:image" content="https://acier-tecnologia.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Símbolo da Acier Tecnologia em aço, com a barra laranja, e a frase Software simples, feito para durar.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-500.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Acier Tecnologia","url":"https://acier-tecnologia.github.io/","logo":"https://acier-tecnologia.github.io/assets/apple-touch-icon.png","email":"aciertecnologia@gmail.com","description":"Estúdio independente de software.","owns":{"@type":"SoftwareApplication","name":"Meu Ritmo","operatingSystem":"Android","applicationCategory":"HealthApplication"}}</script>
 <style>
-:root { --bg:#F2F3F3; --card:#FFFFFF; --ink:#17191B; --muted:#5E656B; --line:#D5D9DC; --brasa:#B3361A; color-scheme: light; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#17191B; --card:#202326; --ink:#F2F3F3; --muted:#A3A9AE; --line:#2E3235; --brasa:#E4572E; color-scheme: dark; } }
-:root[data-theme="dark"] { --bg:#17191B; --card:#202326; --ink:#F2F3F3; --muted:#A3A9AE; --line:#2E3235; --brasa:#E4572E; color-scheme: dark; }
-* { box-sizing: border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.55;
-  padding-left:max(20px, env(safe-area-inset-left,0px)); padding-right:max(20px, env(safe-area-inset-right,0px)); }
-.wrap { max-width: 760px; margin: 0 auto; padding-block: 56px 40px; }
-.lockup { width: min(320px, 78%); height: auto; display:block; color: var(--ink); }
-h1 { font-size: clamp(1.7rem, 5vw, 2.4rem); line-height:1.15; margin: 56px 0 12px; font-weight: 800; letter-spacing:-0.01em; text-wrap: balance; }
-.lead { color: var(--muted); font-size:1.1rem; max-width: 56ch; margin:0; }
-h2 { font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin: 56px 0 14px; font-weight:600; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:6px; padding: 20px 22px; display:flex; flex-wrap:wrap; gap: 14px 24px; align-items:center; justify-content:space-between; }
-.card .code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size:.78rem; letter-spacing:.1em; color:var(--muted); }
-.card .name { font-size:1.25rem; font-weight:700; margin:2px 0; }
-.card p { margin:0; color:var(--muted); max-width: 46ch; }
-.links { display:flex; gap: 8px 18px; flex-wrap:wrap; }
-a { color: var(--brasa); font-weight:600; text-underline-offset: 3px; }
-a:focus-visible { outline: 3px solid var(--brasa); outline-offset: 3px; border-radius:2px; }
-footer { border-top:1px solid var(--line); margin-top:56px; padding-top:20px; color:var(--muted); font-size:.9rem; }
+@font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(assets/fonts/manrope-500.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(assets/fonts/manrope-700.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:800;font-display:swap;src:url(assets/fonts/manrope-800.woff2) format("woff2")}
+
+:root{
+  --graphite:#17191B; --graphite-2:#202326; --night:#0F1113;
+  --steel:#F2F3F3; --steel-2:#C9CED2; --steel-3:#9AA1A7;
+  --brasa:#E4572E; --brasa-deep:#B3361A; --brasa-btn:#C9441D; --brasa-soft:#FF8A4C;
+  --forest:#1F4D3A; --forest-2:#183E2F; --lime:#C8F169; --on-lime:#1A2E05;
+  --bg:#F2F3F3; --surface:#FFFFFF; --ink:#17191B; --muted:#4E555B; --line:#D5D9DC; --link:#B3361A;
+  --font:"Manrope","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;
+  --gut:max(5vw,16px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111315;--surface:#1B1E21;--ink:#ECEEEF;--muted:#A9B0B5;--line:#2C3135;--link:#FF8A4C;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#111315;--surface:#1B1E21;--ink:#ECEEEF;--muted:#A9B0B5;--line:#2C3135;--link:#FF8A4C;color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;font-weight:800;text-wrap:balance}
+p{margin:0}
+a{color:var(--link);font-weight:700;text-underline-offset:3px;text-decoration-thickness:1.5px}
+:focus-visible{outline:3px solid var(--brasa-soft);outline-offset:3px;border-radius:6px}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin-inline:auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--brasa-btn);color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none}
+.skip:focus{top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.7rem 1.35rem;border-radius:999px;font:800 1rem/1 var(--font);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background-color .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.hot{background:var(--brasa-btn);color:#fff}
+.btn.hot:hover{background:#B83C18}
+.btn.ghost{border-color:rgba(242,243,243,.35);color:var(--steel)}
+.btn.ghost:hover{border-color:var(--steel)}
+.tag{display:inline-flex;align-items:center;gap:.45rem;font-size:.9rem;font-weight:700;padding:.3rem .8rem;border-radius:999px}
+.tag::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:currentColor}
+
+/* Navegação */
+.top{position:sticky;top:0;z-index:20;background:rgba(23,25,27,.86);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(242,243,243,.08);color:var(--steel);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{display:inline-flex;color:var(--steel);border-radius:6px}
+.brand svg{height:30px;width:auto}
+.top nav{display:flex;align-items:center;gap:.25rem}
+.top nav a{white-space:nowrap;color:var(--steel-2);text-decoration:none;font-weight:700;font-size:.97rem;padding:.6rem .85rem;border-radius:999px}
+.top nav a:hover{color:#fff;background:rgba(242,243,243,.08)}
+.top nav .btn{min-height:44px;padding:.55rem 1.1rem;margin-left:.35rem;color:#fff}
+@media (max-width:760px){.top nav a:not(.btn){display:none}}
+
+/* Abertura */
+.hero{background:var(--graphite);color:var(--steel);position:relative;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 70% at 78% 58%,rgba(228,87,46,.22),transparent 70%),radial-gradient(40% 50% at 10% 0%,rgba(242,243,243,.06),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:clamp(24px,4vw,64px);padding-block:clamp(48px,8vw,112px) clamp(56px,8vw,120px)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.02;max-width:12ch}
+.hero .lead{margin-top:1.4rem;font-size:clamp(1.08rem,1.6vw,1.25rem);line-height:1.6;color:var(--steel-2);max-width:40ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.forge{width:100%;max-width:560px;justify-self:center;aspect-ratio:1;height:auto;overflow:visible}
+.spark{animation:spark 3.2s ease-out infinite;transform-box:fill-box;opacity:0}
+@keyframes spark{0%{opacity:0;transform:translate(0,0)}12%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+@media (prefers-reduced-motion:reduce){.spark{opacity:.8}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.forge{max-width:360px;order:-1;margin-bottom:-8px}.hero h1{max-width:14ch}}
+
+/* Seções */
+.sec{padding-block:clamp(64px,9vw,120px)}
+.head{display:grid;gap:1rem;max-width:44rem;margin-bottom:clamp(32px,5vw,56px)}
+.head h2{font-size:clamp(2rem,4.2vw,3.1rem)}
+.head p{color:var(--muted);font-size:1.12rem}
+
+/* Meu Ritmo */
+.ritmo{background:var(--forest);color:#F5F6F1;border-radius:28px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);position:relative;isolation:isolate}
+.ritmo::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(55% 70% at 85% 40%,rgba(200,241,105,.20),transparent 70%)}
+.ritmo .txt{padding:clamp(28px,5vw,64px);display:grid;align-content:center;gap:1.2rem}
+.ritmo .tag{background:rgba(200,241,105,.16);color:var(--lime);justify-self:start}
+.ritmo .name{display:flex;align-items:center;gap:.9rem}
+.ritmo .name svg{width:56px;height:56px;flex:none;border-radius:14px}
+.ritmo h3{font-size:clamp(2.1rem,4.4vw,3.2rem);white-space:nowrap}
+.ritmo .txt>p{color:#D7E3DB;font-size:1.1rem;max-width:42ch}
+.feat{list-style:none;padding:0;margin:.4rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 1.4rem}
+.feat li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:.7rem;align-items:start;line-height:1.4}
+.feat .ic{width:28px;height:28px;border-radius:9px;background:var(--lime);color:var(--on-lime);display:grid;place-items:center}
+.feat .ic svg{width:16px;height:16px}
+.feat strong{display:block;color:#fff}
+.feat span{color:#B9D2C3;font-size:.95rem}
+.trust{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:.6rem 0 0;list-style:none}
+.trust li{font-size:.9rem;font-weight:700;border:1px solid rgba(245,246,241,.25);border-radius:999px;padding:.35rem .85rem;color:#E6EDE8}
+.ritmo .act{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;margin-top:.6rem}
+.ritmo .act .btn{background:var(--lime);color:var(--on-lime)}
+.ritmo .act a:not(.btn){color:var(--lime)}
+.ritmo .stage{position:relative;display:grid;place-items:end center;padding:clamp(28px,4vw,48px) 16px 0;min-height:440px}
+.ritmo .note{position:absolute;right:20px;top:14px;font-size:.8rem;color:#9DBBA9}
+@media (max-width:900px){.ritmo{grid-template-columns:minmax(0,1fr)}.ritmo .stage{min-height:0;padding-top:40px}}
+@media (max-width:520px){.feat{grid-template-columns:minmax(0,1fr)}}
+
+/* Celular desenhado */
+.phone{width:min(300px,82%);aspect-ratio:9/18.5;background:#0B0D0C;border-radius:42px 42px 0 0;padding:12px 12px 0;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 2px #2A2F2C;position:relative;transform:translateY(8px)}
+.phone::after{content:"";position:absolute;top:22px;left:50%;width:76px;height:20px;margin-left:-38px;background:#0B0D0C;border-radius:999px}
+.scr{background:#F5F6F1;color:#17231D;border-radius:32px 32px 0 0;height:100%;overflow:hidden;font-size:12px;line-height:1.35;display:flex;flex-direction:column}
+.scr .bar{background:var(--forest);color:#F5F6F1;padding:44px 16px 16px}
+.scr .bar small{display:block;color:#B9D2C3;font-weight:700;font-size:11px}
+.scr .bar b{display:block;font-size:19px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.scr .prog{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;font-size:11px;color:#D7E3DB}
+.scr .prog i{flex:1;height:6px;border-radius:9px;background:rgba(245,246,241,.2);overflow:hidden}
+.scr .prog i::before{content:"";display:block;width:43%;height:100%;background:var(--lime);border-radius:9px}
+.scr .list{padding:12px;display:grid;gap:8px}
+.ex{background:#fff;border:1px solid #E3E6DC;border-radius:14px;padding:10px 12px}
+.ex .t{display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:800;font-size:13px}
+.ex .t em{font-style:normal;font-weight:700;font-size:10.5px;color:#4F5B55}
+.ex .rows{display:grid;gap:4px;margin-top:7px}
+.ex .r{display:grid;grid-template-columns:18px 1fr 1fr 22px;gap:6px;align-items:center;font-size:11px;font-weight:700;color:#4F5B55}
+.ex .r span:first-child{color:#17231D}
+.ok{width:20px;height:20px;border-radius:50%;border:2px solid #C7CDC4;display:grid;place-items:center}
+.ok.on{background:var(--forest);border-color:var(--forest)}
+.ok.on::before{content:"";width:8px;height:5px;border:2px solid var(--lime);border-top:0;border-right:0;transform:rotate(-45deg) translateY(-1px)}
+.ex.now{border-color:var(--forest);box-shadow:0 0 0 2px rgba(31,77,58,.15)}
+.ex.dim{opacity:.55}
+
+/* Outras linhas */
+.lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px);margin-top:clamp(16px,2vw,24px)}
+.card{border-radius:24px;padding:clamp(24px,4vw,44px);display:grid;gap:1rem;align-content:start;position:relative;overflow:hidden;isolation:isolate}
+.card h3{font-size:clamp(1.6rem,3vw,2.2rem)}
+.card p{max-width:40ch}
+.orion{background:#0E1322;color:#E8ECF6}
+.orion::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(1.5px 1.5px at 20% 30%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 70% 20%,#cfd8ff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 85% 70%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 40% 80%,#cfd8ff 50%,transparent 51%),radial-gradient(1px 1px at 60% 55%,#fff 50%,transparent 51%),radial-gradient(50% 60% at 90% 10%,rgba(127,160,255,.18),transparent 70%)}
+.orion .tag{background:rgba(143,170,255,.14);color:#AFC2FF;justify-self:start}
+.orion p{color:#B7C0D6}
+.orion .star{width:76px;height:76px;justify-self:start}
+.made{background:var(--surface);border:1px solid var(--line)}
+.made .tag{background:rgba(228,87,46,.12);color:var(--link);justify-self:start}
+.made p{color:var(--muted)}
+.made .mk{width:76px;height:76px;color:var(--ink);justify-self:start}
+@media (max-width:800px){.lines{grid-template-columns:minmax(0,1fr)}}
+
+/* Princípios */
+.how{background:var(--surface);border-block:1px solid var(--line)}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);list-style:none;padding:0;margin:0}
+.rules li{display:grid;gap:.7rem;align-content:start;padding-top:1.4rem;border-top:2px solid var(--ink)}
+.rules .ic{width:44px;height:44px;color:var(--brasa);justify-self:start}
+.rules h3{font-size:1.3rem;letter-spacing:-.015em}
+.rules p{color:var(--muted);font-size:1rem}
+@media (max-width:980px){.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:540px){.rules{grid-template-columns:minmax(0,1fr)}}
+
+/* Andamento */
+.track{display:grid;gap:clamp(20px,3vw,32px)}
+.row{display:grid;grid-template-columns:minmax(0,12rem) minmax(0,1fr);gap:1rem 2rem;align-items:start;padding:clamp(20px,3vw,28px);background:var(--surface);border:1px solid var(--line);border-radius:20px}
+.row h3{font-size:1.35rem}
+.row h3 small{display:block;font-size:.95rem;color:var(--muted);font-weight:700;letter-spacing:0;margin-top:.3rem}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
+.steps li{position:relative;padding:2.1rem .9rem 0 0;font-weight:700;line-height:1.35}
+.steps li::before{content:"";position:absolute;top:.35rem;left:0;width:20px;height:20px;border-radius:50%;background:var(--surface);border:3px solid var(--line);z-index:1}
+.steps li::after{content:"";position:absolute;top:.95rem;left:0;right:0;height:3px;background:var(--line)}
+.steps li:last-child::after{right:auto;width:0}
+.steps .done::before{background:var(--ink);border-color:var(--ink)}
+.steps .done::after{background:var(--ink)}
+.steps .now::before{background:var(--brasa);border-color:var(--brasa);box-shadow:0 0 0 6px rgba(228,87,46,.18)}
+.steps span{display:block;font-weight:500;color:var(--muted);font-size:.92rem;margin-top:.2rem}
+.steps .now span{color:var(--link);font-weight:700}
+@media (max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr);gap:1.1rem}.steps li{padding:0 0 0 2.2rem}.steps li::before{top:0}.steps li::after{top:20px;bottom:-1.1rem;left:9px;right:auto;width:3px;height:auto}.steps li:last-child::after{display:none}}
+
+/* Contato */
+.talk{background:var(--graphite);color:var(--steel);position:relative;overflow:hidden;isolation:isolate}
+.talk::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 80% at 100% 100%,rgba(228,87,46,.25),transparent 70%)}
+.talk .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.talk h2{font-size:clamp(2.2rem,4.8vw,3.6rem)}
+.talk .head p{color:var(--steel-2)}
+.mails{display:grid;gap:14px}
+.mail{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:space-between;background:var(--graphite-2);border:1px solid rgba(242,243,243,.1);border-radius:20px;padding:20px 22px}
+.mail small{flex:1 0 100%;color:var(--steel-3);font-weight:700;font-size:.92rem}
+.mail a.addr{flex:0 1 auto;color:#fff;font-size:clamp(1.05rem,2.2vw,1.3rem);font-weight:800;text-decoration:none;overflow-wrap:anywhere}
+.mail a.addr:hover{color:var(--brasa-soft)}
+.copy{flex:none;font:800 .9rem/1 var(--font);min-height:44px;padding:0 1rem;border-radius:999px;border:1px solid rgba(242,243,243,.3);background:transparent;color:var(--steel);cursor:pointer}
+.copy:hover{border-color:var(--steel)}
+.copy[data-ok]{background:var(--brasa-btn);border-color:var(--brasa-btn);color:#fff}
+@media (max-width:860px){.talk .wrap{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--night);color:var(--steel-3);font-size:.95rem;padding-bottom:env(safe-area-inset-bottom,0px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;padding-block:28px}
+footer .brand svg{height:40px}
+footer nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+footer a{color:var(--steel-2);font-weight:700}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header><svg viewBox="0 -2 480 104" class="lockup" role="img" aria-label="Acier Tecnologia"><g transform="translate(0,-10)"><polygon points="49.00,10.00 71.00,10.00 87.77,51.00 32.23,51.00" fill="currentColor"/><polygon points="29.36,58.00 90.64,58.00 95.55,70.00 24.45,70.00" fill="#E4572E"/><polygon points="21.59,77.00 98.41,77.00 111.91,110.00 89.00,110.00 79.20,86.00 40.80,86.00 31.00,110.00 8.09,110.00" fill="currentColor"/></g><g transform="translate(146,14) scale(0.62)"><path d="M42,0 L78,0 L120,100 L90,100 L80.76,78 L39.24,78 L30,100 L0,100 Z M60,28.6 L73.2,60 L46.8,60 Z" fill="currentColor" fill-rule="evenodd"/><path d="M236.2,32 A56,50 0 1 0 236.2,68 L207,68 A30,28 0 1 1 207,32 Z" fill="currentColor" fill-rule="evenodd"/><path d="M256,0 L282,0 L282,100 L256,100 Z" fill="currentColor" fill-rule="evenodd"/><path d="M300,0 L392,0 L392,22 L326,22 L326,39 L384,39 L384,61 L326,61 L326,78 L392,78 L392,100 L300,100 Z" fill="currentColor" fill-rule="evenodd"/><path d="M408,0 L478,0 A31,31 0 0 1 478,62 L434,62 L434,100 L408,100 Z M434,22 L478,22 A9,9 0 0 1 478,40 L434,40 Z" fill="currentColor" fill-rule="evenodd"/><path d="M456,56 L484,56 L516,100 L488,100 Z" fill="currentColor" fill-rule="evenodd"/></g><g transform="translate(146,92)"><path d="M0.0 1.4469798657718123H3.4328859060402683V11.0H5.123489932885906V1.4469798657718123H8.541610738255033V0.0H0.0Z" fill="currentColor"/><path d="M35.003639075316926 11.0H41.972766592095454V9.553020134228188H36.686860551826996V6.1644295302013425H41.5593437733035V4.724832214765101H36.686860551826996V1.4469798657718123H41.92847129008203V0.0H35.003639075316926Z" fill="currentColor"/><path d="M73.38848620432512 11.14765100671141C75.8173452647278 11.14765100671141 77.58915734526471 9.612080536912751 77.92875466070096 7.434228187919463H76.23076808351975C75.95023117076806 8.836912751677852 74.77640566741236 9.612080536912751 73.40325130499626 9.612080536912751C71.52070096942579 9.612080536912751 70.10325130499626 8.17986577181208 70.10325130499626 5.507382550335571C70.10325130499626 2.8496644295302023 71.51331841909023 1.3879194630872487 73.40325130499626 1.3879194630872487C74.77640566741236 1.3879194630872487 75.95023117076806 2.155704697986577 76.23076808351975 3.558389261744966H77.92137211036538C77.55224459358686 1.2255033557046975 75.70660700969424 -0.14765100671140985 73.38848620432512 -0.14765100671140985C70.53882177479491 -0.14765100671140985 68.43479492915733 1.9785234899328863 68.43479492915733 5.507382550335571C68.43479492915733 9.021476510067114 70.53143922445935 11.14765100671141 73.38848620432512 11.14765100671141Z" fill="currentColor"/><path d="M104.39078299776286 11.0H106.09615212527963V5.130872483221476C106.09615212527963 4.562416107382551 106.03709172259508 3.4255033557046977 105.97064876957494 2.0449664429530205C106.76796420581655 3.5214765100671146 107.18876957494406 4.281879194630872 107.72769574944071 5.145637583892618L111.44111856823265 11.0H113.39011185682327V0.0H111.68474272930648V6.260402684563759C111.68474272930648 6.8953020134228185 111.71427293064876 7.921476510067114 111.79548098434003 8.984563758389262C111.30823266219238 7.928859060402685 110.81360178970917 7.094630872483222 110.47400447427293 6.548322147651007L106.33239373601789 0.0H104.39078299776286Z" fill="currentColor"/><path d="M144.8205965697241 11.14765100671141C147.6702609992543 11.14765100671141 149.7742878448919 9.021476510067114 149.7742878448919 5.507382550335571C149.7742878448919 1.9785234899328863 147.6702609992543 -0.14765100671140985 144.8205965697241 -0.14765100671140985C141.96354958985833 -0.14765100671140985 139.85214019388516 1.9785234899328863 139.85214019388516 5.507382550335571C139.85214019388516 9.021476510067114 141.96354958985833 11.14765100671141 144.8205965697241 11.14765100671141ZM144.8205965697241 9.612080536912751C142.93066368381807 9.612080536912751 141.5205965697241 8.165100671140939 141.5205965697241 5.507382550335571C141.5205965697241 2.8422818791946316 142.93066368381807 1.3879194630872487 144.8205965697241 1.3879194630872487C146.695764354959 1.3879194630872487 148.10583146905296 2.834899328859061 148.10583146905296 5.507382550335571C148.10583146905296 8.165100671140939 146.695764354959 9.612080536912751 144.8205965697241 9.612080536912751Z" fill="currentColor"/><path d="M176.23631618195378 11.0H182.9027591349739V9.553020134228188H177.91953765846384V0.0H176.23631618195378Z" fill="currentColor"/><path d="M214.33324384787474 11.14765100671141C217.18290827740495 11.14765100671141 219.28693512304253 9.021476510067114 219.28693512304253 5.507382550335571C219.28693512304253 1.9785234899328863 217.18290827740495 -0.14765100671140985 214.33324384787474 -0.14765100671140985C211.47619686800897 -0.14765100671140985 209.3647874720358 1.9785234899328863 209.3647874720358 5.507382550335571C209.3647874720358 9.021476510067114 211.47619686800897 11.14765100671141 214.33324384787474 11.14765100671141ZM214.33324384787474 9.612080536912751C212.4433109619687 9.612080536912751 211.03324384787473 8.165100671140939 211.03324384787473 5.507382550335571C211.03324384787473 2.8422818791946316 212.4433109619687 1.3879194630872487 214.33324384787474 1.3879194630872487C216.20841163310965 1.3879194630872487 217.6184787472036 2.834899328859061 217.6184787472036 5.507382550335571C217.6184787472036 8.165100671140939 216.20841163310965 9.612080536912751 214.33324384787474 9.612080536912751Z" fill="currentColor"/><path d="M250.75433258762118 11.14765100671141C253.41943325876213 11.14765100671141 255.346278896346 9.405369127516778 255.346278896346 6.622147651006712V5.359731543624161H251.00533929903057V6.7476510067114095H253.6999701715138C253.66305741983595 8.504697986577181 252.5039970171514 9.612080536912751 250.76171513795674 9.612080536912751C248.82010439970173 9.612080536912751 247.41741983594332 8.1503355704698 247.41741983594332 5.5C247.41741983594332 2.8422818791946316 248.84225205070842 1.3879194630872487 250.6952721849366 1.3879194630872487C252.14225205070844 1.3879194630872487 253.1241312453393 2.1926174496644304 253.5227889634601 3.4771812080536915H255.2503057419836C254.88117822520508 1.3362416107382558 253.0503057419836 -0.14765100671140985 250.68050708426549 -0.14765100671140985C247.83084265473528 -0.14765100671140985 245.7489634601044 1.9932885906040276 245.7489634601044 5.507382550335571C245.7489634601044 8.984563758389262 247.76439970171515 11.14765100671141 250.75433258762118 11.14765100671141Z" fill="currentColor"/><path d="M283.49152870991793 0.0H281.8083072334079V11.0H283.49152870991793Z" fill="currentColor"/><path d="M309.9535570469799 11.0H311.77704697986576L312.75892617449665 8.098657718120805H317.08510067114094L318.0965100671141 11.0H319.92L315.93342281879194 0.0H313.8663087248322ZM313.2387919463087 6.695973154362417 313.8515436241611 4.879865771812081C314.1246979865772 4.038255033557047 314.4642953020134 2.8939597315436245 314.8924832214765 1.3214765100671144C315.32805369127516 2.879194630872483 315.66026845637583 4.001342281879195 315.95557046979866 4.879865771812081L316.5904697986577 6.695973154362417Z" fill="currentColor"/></g></svg></header>
-  <main>
-    <h1>Software simples, feito para durar.</h1>
-    <p class="lead">A Acier Tecnologia faz aplicativos para o dia a dia. Cada um resolve uma coisa, funciona sem enfeite e respeita os dados de quem usa.</p>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-    <h2>Aplicativos</h2>
-    <div class="card">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Acier Tecnologia, início"><svg viewBox="0 -2 470 82" role="img" aria-hidden="true" focusable="false"><g transform="translate(0,-10)"><polygon points="49.00,10.00 71.00,10.00 87.77,51.00 32.23,51.00" fill="currentColor"/><polygon points="29.36,58.00 90.64,58.00 95.55,70.00 24.45,70.00" fill="#E4572E"/><polygon points="21.59,77.00 98.41,77.00 111.91,110.00 89.00,110.00 79.20,86.00 40.80,86.00 31.00,110.00 8.09,110.00" fill="currentColor"/></g><g transform="translate(146,14) scale(0.62)"><path d="M42,0 L78,0 L120,100 L90,100 L80.76,78 L39.24,78 L30,100 L0,100 Z M60,28.6 L73.2,60 L46.8,60 Z" fill="currentColor" fill-rule="evenodd"/><path d="M236.2,32 A56,50 0 1 0 236.2,68 L207,68 A30,28 0 1 1 207,32 Z" fill="currentColor" fill-rule="evenodd"/><path d="M256,0 L282,0 L282,100 L256,100 Z" fill="currentColor" fill-rule="evenodd"/><path d="M300,0 L392,0 L392,22 L326,22 L326,39 L384,39 L384,61 L326,61 L326,78 L392,78 L392,100 L300,100 Z" fill="currentColor" fill-rule="evenodd"/><path d="M408,0 L478,0 A31,31 0 0 1 478,62 L434,62 L434,100 L408,100 Z M434,22 L478,22 A9,9 0 0 1 478,40 L434,40 Z" fill="currentColor" fill-rule="evenodd"/><path d="M456,56 L484,56 L516,100 L488,100 Z" fill="currentColor" fill-rule="evenodd"/></g></svg></a>
+    <nav aria-label="Principal">
+      <a href="#produtos">Produtos</a>
+      <a href="#como">Como trabalhamos</a>
+      <a href="#andamento">Andamento</a>
+      <a class="btn hot" href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio" aria-labelledby="t-hero">
+    <div class="wrap">
       <div>
-        <div class="code">AC-01 · APP · ANDROID</div>
-        <div class="name">Meu Ritmo</div>
-        <p>Registro de treinos de musculação. Funciona sem internet e sem conta, com os dados só no seu celular.</p>
+        <h1 id="t-hero">Software simples, feito para durar.</h1>
+        <p class="lead">A Acier Tecnologia é um estúdio independente de software. Cada produto resolve uma coisa bem feita, funciona sem enfeite e respeita os dados de quem usa.</p>
+        <div class="cta">
+          <a class="btn hot" href="#meu-ritmo">Conheça o Meu Ritmo</a>
+          <a class="btn ghost" href="#contato">Fale com a Acier</a>
+        </div>
       </div>
-      <div class="links"><a href="meu-ritmo/privacidade/">Privacidade e termos de uso</a></div>
+      <svg class="forge" viewBox="-10 -14 140 140" aria-hidden="true" focusable="false">
+<defs>
+ <linearGradient id="st" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#D3D7DA"/><stop offset=".55" stop-color="#B6BCC1"/><stop offset="1" stop-color="#7C848B"/></linearGradient>
+ <linearGradient id="br" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB07A"/><stop offset=".5" stop-color="#FF6A35"/><stop offset="1" stop-color="#C2401E"/></linearGradient>
+ <radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF6A35" stop-opacity=".55"/><stop offset="1" stop-color="#FF6A35" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2E32"/><stop offset="1" stop-color="#17191B" stop-opacity="0"/></linearGradient>
+</defs>
+<ellipse cx="62" cy="118" rx="58" ry="6" fill="#0B0C0D" opacity=".7"/>
+<ellipse cx="60" cy="64" rx="58" ry="30" fill="url(#gl)"/>
+<g><polygon points="49.00,10.00 71.00,10.00 74.20,14.20 52.20,14.20" fill="#565C62"/><polygon points="71.00,10.00 87.77,51.00 90.97,55.20 74.20,14.20" fill="#565C62"/><polygon points="87.77,51.00 32.23,51.00 35.43,55.20 90.97,55.20" fill="#565C62"/><polygon points="32.23,51.00 49.00,10.00 52.20,14.20 35.43,55.20" fill="#565C62"/><polygon points="49.00,10.00 71.00,10.00 87.77,51.00 32.23,51.00" fill="url(#st)"/><polygon points="49.00,10.00 71.00,10.00 72.00,12.40 48.00,12.40" fill="#FFFFFF" opacity=".8"/></g>
+<g><polygon points="29.36,58.00 90.64,58.00 93.84,62.20 32.56,62.20" fill="#8E2C15"/><polygon points="90.64,58.00 95.55,70.00 98.75,74.20 93.84,62.20" fill="#8E2C15"/><polygon points="95.55,70.00 24.45,70.00 27.65,74.20 98.75,74.20" fill="#8E2C15"/><polygon points="24.45,70.00 29.36,58.00 32.56,62.20 27.65,74.20" fill="#8E2C15"/><polygon points="29.36,58.00 90.64,58.00 95.55,70.00 24.45,70.00" fill="url(#br)"/><polygon points="29.36,58.00 90.64,58.00 91.44,59.80 28.56,59.80" fill="#FFD2B3" opacity=".85"/></g>
+<g><polygon points="21.59,77.00 98.41,77.00 101.61,81.20 24.79,81.20" fill="#4A5056"/><polygon points="98.41,77.00 111.91,110.00 115.11,114.20 101.61,81.20" fill="#4A5056"/><polygon points="111.91,110.00 89.00,110.00 92.20,114.20 115.11,114.20" fill="#4A5056"/><polygon points="89.00,110.00 79.20,86.00 82.40,90.20 92.20,114.20" fill="#4A5056"/><polygon points="79.20,86.00 40.80,86.00 44.00,90.20 82.40,90.20" fill="#4A5056"/><polygon points="40.80,86.00 31.00,110.00 34.20,114.20 44.00,90.20" fill="#4A5056"/><polygon points="31.00,110.00 8.09,110.00 11.29,114.20 34.20,114.20" fill="#4A5056"/><polygon points="8.09,110.00 21.59,77.00 24.79,81.20 11.29,114.20" fill="#4A5056"/><polygon points="21.59,77.00 98.41,77.00 111.91,110.00 89.00,110.00 79.20,86.00 40.80,86.00 31.00,110.00 8.09,110.00" fill="url(#st)"/><polygon points="21.59,77.00 98.41,77.00 99.41,79.40 20.59,79.40" fill="#FFFFFF" opacity=".75"/></g>
+<circle class="spark" cx="49.4" cy="61.2" r="0.82" fill="#FFB07A" style="--dx:11px;--dy:-44px;animation-delay:1.17s"/><circle class="spark" cx="33.5" cy="64.1" r="0.54" fill="#FFB07A" style="--dx:-35px;--dy:-32px;animation-delay:0.29s"/><circle class="spark" cx="55.5" cy="66.6" r="0.88" fill="#FFB07A" style="--dx:-29px;--dy:-39px;animation-delay:3.03s"/><circle class="spark" cx="64.6" cy="63.2" r="1.02" fill="#FFB07A" style="--dx:36px;--dy:-45px;animation-delay:0.93s"/><circle class="spark" cx="38.7" cy="60.9" r="0.61" fill="#FFB07A" style="--dx:-15px;--dy:-20px;animation-delay:1.86s"/><circle class="spark" cx="68.3" cy="63.0" r="0.54" fill="#FFB07A" style="--dx:4px;--dy:-44px;animation-delay:0.66s"/><circle class="spark" cx="70.8" cy="63.4" r="0.77" fill="#FFB07A" style="--dx:-14px;--dy:-27px;animation-delay:0.96s"/><circle class="spark" cx="77.7" cy="65.6" r="0.82" fill="#FFB07A" style="--dx:-19px;--dy:-28px;animation-delay:2.80s"/><circle class="spark" cx="73.8" cy="62.3" r="0.75" fill="#FFB07A" style="--dx:36px;--dy:-42px;animation-delay:2.42s"/><circle class="spark" cx="39.1" cy="63.9" r="0.96" fill="#FFB07A" style="--dx:-35px;--dy:-25px;animation-delay:1.83s"/><circle class="spark" cx="82.5" cy="62.5" r="0.85" fill="#FFB07A" style="--dx:15px;--dy:-27px;animation-delay:1.46s"/><circle class="spark" cx="80.4" cy="67.6" r="0.54" fill="#FFB07A" style="--dx:-2px;--dy:-25px;animation-delay:2.24s"/><circle class="spark" cx="68.8" cy="67.9" r="0.73" fill="#FFB07A" style="--dx:24px;--dy:-37px;animation-delay:2.14s"/><circle class="spark" cx="31.4" cy="63.7" r="0.54" fill="#FFB07A" style="--dx:-25px;--dy:-42px;animation-delay:2.46s"/><circle class="spark" cx="37.8" cy="62.0" r="0.55" fill="#FFB07A" style="--dx:-8px;--dy:-18px;animation-delay:1.44s"/><circle class="spark" cx="63.0" cy="67.1" r="0.67" fill="#FFB07A" style="--dx:24px;--dy:-18px;animation-delay:1.33s"/>
+</svg>
     </div>
+  </section>
 
-    <h2>Contato</h2>
-    <p style="margin:0">Dúvidas, pedidos ou reclamações: <a href="mailto:aciertecnologia@gmail.com">aciertecnologia@gmail.com</a></p>
-  </main>
-  <footer>© 2026 Acier Tecnologia</footer>
-</div>
+  <section class="sec" id="produtos" aria-labelledby="t-prod">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="t-prod">Produtos</h2>
+        <p>Poucos produtos, cada um cuidado até o detalhe. O primeiro já está nas mãos dos testadores.</p>
+      </div>
+
+      <article class="ritmo" id="meu-ritmo" aria-labelledby="t-ritmo">
+        <div class="txt">
+          <span class="tag">Em teste fechado na Google Play</span>
+          <div class="name"><svg viewBox="15.5 16 80 80" aria-hidden="true" focusable="false"><rect x="15.5" y="16" width="80" height="80" rx="18" fill="#163A2B"/><rect x="15.5" y="16" width="80" height="80" rx="18" fill="none" stroke="#C8F169" stroke-opacity=".35" stroke-width="2"/><path d="M30,56 L41,56 L47,42 L55,70 L61,50 L65,56 L72,56" stroke="#F5F6F1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="78" cy="56" r="6" fill="#C8F169"/></svg><h3 id="t-ritmo">Meu Ritmo</h3></div>
+          <p>App Android de treino de musculação. Mostra o treino do dia, guarda séries, cargas e repetições e acompanha a sua evolução, mesmo depois de um dia cansativo.</p>
+          <ul class="feat">
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9v6M6 6v12M18 6v12M21 9v6M6 12h12"/></svg></span><div><strong>Treino do dia</strong><span>Plano sugerido e ajustável, com a carga anterior à vista.</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><div><strong>Evolução</strong><span>Cargas por exercício, recordes e peso corporal.</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><div><strong>Água</strong><span>Meta diária calculada a partir do seu peso.</span></div></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><div><strong>Calendário</strong><span>Os dias treinados do mês e o que foi feito em cada um.</span></div></li>
+          </ul>
+          <ul class="trust" aria-label="Privacidade">
+            <li>Sem conta</li><li>Funciona sem internet</li><li>Sem anúncios</li><li>Dados só no celular</li>
+          </ul>
+          <div class="act">
+            <a class="btn" href="mailto:contato.meuritmo@gmail.com?subject=Lan%C3%A7amento%20do%20Meu%20Ritmo">Avise-me quando lançar</a>
+            <a href="meu-ritmo/privacidade/">Privacidade e termos de uso</a>
+          </div>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="phone"><div class="scr">
+            <div class="bar"><small>Hoje · Treino A</small><b>Empurrar</b><div class="prog"><i></i>3 de 7</div></div>
+            <div class="list">
+              <div class="ex"><div class="t">Supino reto <em>4 × 8–10</em></div><div class="rows">
+                <div class="r"><span>1</span><span>40 kg</span><span>10 reps</span><span class="ok on"></span></div>
+                <div class="r"><span>2</span><span>40 kg</span><span>9 reps</span><span class="ok on"></span></div></div></div>
+              <div class="ex now"><div class="t">Desenvolvimento <em>3 × 10–12</em></div><div class="rows">
+                <div class="r"><span>1</span><span>14 kg</span><span>12 reps</span><span class="ok on"></span></div>
+                <div class="r"><span>2</span><span>14 kg</span><span>11 reps</span><span class="ok"></span></div>
+                <div class="r"><span>3</span><span>14 kg</span><span>– reps</span><span class="ok"></span></div></div></div>
+              <div class="ex dim"><div class="t">Tríceps francês <em>3 × 10–12</em></div></div>
+              <div class="ex dim"><div class="t">Elevação lateral <em>3 × 12–15</em></div></div>
+            </div>
+          </div></div>
+          <span class="note">Tela ilustrativa</span>
+        </div>
+      </article>
+
+      <div class="lines">
+        <article class="card orion" aria-labelledby="t-orion">
+          <svg class="star" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#AFC2FF"/></linearGradient></defs><polygon points="50,4 58.5,41 41.5,41" fill="url(#sg)"/><polygon points="38,45 62,45 96,50 62,55 38,55 4,50" fill="#7FA0FF"/><polygon points="41.5,59 58.5,59 50,96" fill="url(#sg)"/></svg>
+          <span class="tag">Em desenvolvimento</span>
+          <h3 id="t-orion">Orion</h3>
+          <p>Robô de negociação automática para o mini-índice da B3. Está em testes e só será oferecido quando os resultados reais sustentarem o que ele faz. Sem promessa de ganho.</p>
+        </article>
+        <article class="card made" aria-labelledby="t-made">
+          <svg class="mk" viewBox="0 0 76 76" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="12" width="64" height="48" rx="8"/><path d="M6 24h64"/><circle cx="14" cy="18" r="1.5" fill="currentColor"/><circle cx="20" cy="18" r="1.5" fill="currentColor"/><path d="M28 36l-6 6 6 6M48 36l6 6-6 6" stroke="#E4572E"/><path d="M41 33l-6 18"/></svg>
+          <span class="tag">Novos projetos</span>
+          <h3 id="t-made">Sites e softwares</h3>
+          <p>Sites, ferramentas e automações feitos com o mesmo cuidado dos nossos apps. Tem uma ideia ou um problema para resolver? <a href="#contato">Conte para a Acier</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec how" id="como" aria-labelledby="t-como">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="t-como">Como a Acier trabalha</h2>
+        <p>Acier é aço em francês. A ideia é a mesma: material simples, bem trabalhado, que aguenta o uso de todo dia.</p>
+      </div>
+      <ul class="rules">
+        <li><svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 20h32l4 8v10H2V28z"/><path d="M6 20l4-12h24l4 12"/><path d="M2 32h40"/></svg><h3>Feito para durar</h3><p>Cada versão passa por testes automáticos antes de sair. Atualizar nunca apaga o que você já registrou.</p></li>
+        <li><svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="11" y="4" width="22" height="36" rx="5"/><rect x="17" y="18" width="10" height="9" rx="2"/><path d="M19 18v-3a3 3 0 0 1 6 0v3"/></svg><h3>Seus dados são seus</h3><p>Sempre que dá, tudo fica no seu aparelho. Nada é vendido, nada é rastreado.</p></li>
+        <li><svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="8" width="36" height="28" rx="5"/><path d="M12 22h20"/><circle cx="32" cy="22" r="4"/></svg><h3>Simples de usar</h3><p>Uma tela, uma tarefa. Menos botões e menos texto de instrução, mais clareza.</p></li>
+        <li><svg class="ic" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 4v36M8 12h28"/><path d="M8 12l-5 12a5 5 0 0 0 10 0zM36 12l-5 12a5 5 0 0 0 10 0z"/><path d="M15 40h14"/></svg><h3>Sem vender sonho</h3><p>Cada produto diz o que faz e o que não faz. Resultado se mostra no uso, não na propaganda.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="andamento" aria-labelledby="t-and">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="t-and">Andamento</h2>
+        <p>Onde cada produto está hoje.</p>
+      </div>
+      <div class="track">
+        <div class="row">
+          <h3>Meu Ritmo<small>App Android</small></h3>
+          <ol class="steps">
+            <li class="done">Protótipo e testes no aparelho<span>Concluído</span></li>
+            <li class="now">Teste fechado na Google Play<span>Agora</span></li>
+            <li>Lançamento na Google Play<span>Em breve</span></li>
+          </ol>
+        </div>
+        <div class="row">
+          <h3>Orion<small>Robô de negociação</small></h3>
+          <ol class="steps">
+            <li class="now">Desenvolvimento e testes<span>Agora</span></li>
+            <li>Validação com resultados reais<span>Depois</span></li>
+            <li>Versão comercial<span>Sem data</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec talk" id="contato" aria-labelledby="t-contato">
+    <div class="wrap">
+      <div class="head" style="margin:0">
+        <h2 id="t-contato">Fale com a Acier</h2>
+        <p>Dúvidas, sugestões, pedidos ou reclamações. A resposta vem por e-mail.</p>
+      </div>
+      <div class="mails">
+        <div class="mail"><small>Acier Tecnologia · projetos e parcerias</small><a class="addr" href="mailto:aciertecnologia@gmail.com">aciertecnologia@gmail.com</a><button class="copy" type="button" data-copy="aciertecnologia@gmail.com" aria-label="Copiar aciertecnologia@gmail.com">Copiar</button></div>
+        <div class="mail"><small>Meu Ritmo · suporte e privacidade do app</small><a class="addr" href="mailto:contato.meuritmo@gmail.com">contato.meuritmo@gmail.com</a><button class="copy" type="button" data-copy="contato.meuritmo@gmail.com" aria-label="Copiar contato.meuritmo@gmail.com">Copiar</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Acier Tecnologia, voltar ao início"><svg viewBox="0 -2 480 104" aria-hidden="true" focusable="false"><g transform="translate(0,-10)"><polygon points="49.00,10.00 71.00,10.00 87.77,51.00 32.23,51.00" fill="currentColor"/><polygon points="29.36,58.00 90.64,58.00 95.55,70.00 24.45,70.00" fill="#E4572E"/><polygon points="21.59,77.00 98.41,77.00 111.91,110.00 89.00,110.00 79.20,86.00 40.80,86.00 31.00,110.00 8.09,110.00" fill="currentColor"/></g><g transform="translate(146,14) scale(0.62)"><path d="M42,0 L78,0 L120,100 L90,100 L80.76,78 L39.24,78 L30,100 L0,100 Z M60,28.6 L73.2,60 L46.8,60 Z" fill="currentColor" fill-rule="evenodd"/><path d="M236.2,32 A56,50 0 1 0 236.2,68 L207,68 A30,28 0 1 1 207,32 Z" fill="currentColor" fill-rule="evenodd"/><path d="M256,0 L282,0 L282,100 L256,100 Z" fill="currentColor" fill-rule="evenodd"/><path d="M300,0 L392,0 L392,22 L326,22 L326,39 L384,39 L384,61 L326,61 L326,78 L392,78 L392,100 L300,100 Z" fill="currentColor" fill-rule="evenodd"/><path d="M408,0 L478,0 A31,31 0 0 1 478,62 L434,62 L434,100 L408,100 Z M434,22 L478,22 A9,9 0 0 1 478,40 L434,40 Z" fill="currentColor" fill-rule="evenodd"/><path d="M456,56 L484,56 L516,100 L488,100 Z" fill="currentColor" fill-rule="evenodd"/></g><g transform="translate(146,92)"><path d="M0.0 1.4469798657718123H3.4328859060402683V11.0H5.123489932885906V1.4469798657718123H8.541610738255033V0.0H0.0Z" fill="currentColor"/><path d="M35.003639075316926 11.0H41.972766592095454V9.553020134228188H36.686860551826996V6.1644295302013425H41.5593437733035V4.724832214765101H36.686860551826996V1.4469798657718123H41.92847129008203V0.0H35.003639075316926Z" fill="currentColor"/><path d="M73.38848620432512 11.14765100671141C75.8173452647278 11.14765100671141 77.58915734526471 9.612080536912751 77.92875466070096 7.434228187919463H76.23076808351975C75.95023117076806 8.836912751677852 74.77640566741236 9.612080536912751 73.40325130499626 9.612080536912751C71.52070096942579 9.612080536912751 70.10325130499626 8.17986577181208 70.10325130499626 5.507382550335571C70.10325130499626 2.8496644295302023 71.51331841909023 1.3879194630872487 73.40325130499626 1.3879194630872487C74.77640566741236 1.3879194630872487 75.95023117076806 2.155704697986577 76.23076808351975 3.558389261744966H77.92137211036538C77.55224459358686 1.2255033557046975 75.70660700969424 -0.14765100671140985 73.38848620432512 -0.14765100671140985C70.53882177479491 -0.14765100671140985 68.43479492915733 1.9785234899328863 68.43479492915733 5.507382550335571C68.43479492915733 9.021476510067114 70.53143922445935 11.14765100671141 73.38848620432512 11.14765100671141Z" fill="currentColor"/><path d="M104.39078299776286 11.0H106.09615212527963V5.130872483221476C106.09615212527963 4.562416107382551 106.03709172259508 3.4255033557046977 105.97064876957494 2.0449664429530205C106.76796420581655 3.5214765100671146 107.18876957494406 4.281879194630872 107.72769574944071 5.145637583892618L111.44111856823265 11.0H113.39011185682327V0.0H111.68474272930648V6.260402684563759C111.68474272930648 6.8953020134228185 111.71427293064876 7.921476510067114 111.79548098434003 8.984563758389262C111.30823266219238 7.928859060402685 110.81360178970917 7.094630872483222 110.47400447427293 6.548322147651007L106.33239373601789 0.0H104.39078299776286Z" fill="currentColor"/><path d="M144.8205965697241 11.14765100671141C147.6702609992543 11.14765100671141 149.7742878448919 9.021476510067114 149.7742878448919 5.507382550335571C149.7742878448919 1.9785234899328863 147.6702609992543 -0.14765100671140985 144.8205965697241 -0.14765100671140985C141.96354958985833 -0.14765100671140985 139.85214019388516 1.9785234899328863 139.85214019388516 5.507382550335571C139.85214019388516 9.021476510067114 141.96354958985833 11.14765100671141 144.8205965697241 11.14765100671141ZM144.8205965697241 9.612080536912751C142.93066368381807 9.612080536912751 141.5205965697241 8.165100671140939 141.5205965697241 5.507382550335571C141.5205965697241 2.8422818791946316 142.93066368381807 1.3879194630872487 144.8205965697241 1.3879194630872487C146.695764354959 1.3879194630872487 148.10583146905296 2.834899328859061 148.10583146905296 5.507382550335571C148.10583146905296 8.165100671140939 146.695764354959 9.612080536912751 144.8205965697241 9.612080536912751Z" fill="currentColor"/><path d="M176.23631618195378 11.0H182.9027591349739V9.553020134228188H177.91953765846384V0.0H176.23631618195378Z" fill="currentColor"/><path d="M214.33324384787474 11.14765100671141C217.18290827740495 11.14765100671141 219.28693512304253 9.021476510067114 219.28693512304253 5.507382550335571C219.28693512304253 1.9785234899328863 217.18290827740495 -0.14765100671140985 214.33324384787474 -0.14765100671140985C211.47619686800897 -0.14765100671140985 209.3647874720358 1.9785234899328863 209.3647874720358 5.507382550335571C209.3647874720358 9.021476510067114 211.47619686800897 11.14765100671141 214.33324384787474 11.14765100671141ZM214.33324384787474 9.612080536912751C212.4433109619687 9.612080536912751 211.03324384787473 8.165100671140939 211.03324384787473 5.507382550335571C211.03324384787473 2.8422818791946316 212.4433109619687 1.3879194630872487 214.33324384787474 1.3879194630872487C216.20841163310965 1.3879194630872487 217.6184787472036 2.834899328859061 217.6184787472036 5.507382550335571C217.6184787472036 8.165100671140939 216.20841163310965 9.612080536912751 214.33324384787474 9.612080536912751Z" fill="currentColor"/><path d="M250.75433258762118 11.14765100671141C253.41943325876213 11.14765100671141 255.346278896346 9.405369127516778 255.346278896346 6.622147651006712V5.359731543624161H251.00533929903057V6.7476510067114095H253.6999701715138C253.66305741983595 8.504697986577181 252.5039970171514 9.612080536912751 250.76171513795674 9.612080536912751C248.82010439970173 9.612080536912751 247.41741983594332 8.1503355704698 247.41741983594332 5.5C247.41741983594332 2.8422818791946316 248.84225205070842 1.3879194630872487 250.6952721849366 1.3879194630872487C252.14225205070844 1.3879194630872487 253.1241312453393 2.1926174496644304 253.5227889634601 3.4771812080536915H255.2503057419836C254.88117822520508 1.3362416107382558 253.0503057419836 -0.14765100671140985 250.68050708426549 -0.14765100671140985C247.83084265473528 -0.14765100671140985 245.7489634601044 1.9932885906040276 245.7489634601044 5.507382550335571C245.7489634601044 8.984563758389262 247.76439970171515 11.14765100671141 250.75433258762118 11.14765100671141Z" fill="currentColor"/><path d="M283.49152870991793 0.0H281.8083072334079V11.0H283.49152870991793Z" fill="currentColor"/><path d="M309.9535570469799 11.0H311.77704697986576L312.75892617449665 8.098657718120805H317.08510067114094L318.0965100671141 11.0H319.92L315.93342281879194 0.0H313.8663087248322ZM313.2387919463087 6.695973154362417 313.8515436241611 4.879865771812081C314.1246979865772 4.038255033557047 314.4642953020134 2.8939597315436245 314.8924832214765 1.3214765100671144C315.32805369127516 2.879194630872483 315.66026845637583 4.001342281879195 315.95557046979866 4.879865771812081L316.5904697986577 6.695973154362417Z" fill="currentColor"/></g></svg></a>
+    <nav aria-label="Rodapé">
+      <a href="meu-ritmo/privacidade/">Meu Ritmo · Privacidade e termos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <span>© <span id="ano">2026</span> Acier Tecnologia</span>
+  </div>
+</footer>
+
+<script>
+{
+  const y = document.getElementById('ano');
+  if (y) y.textContent = String(new Date().getFullYear());
+  for (const b of document.querySelectorAll('[data-copy]')) {
+    b.addEventListener('click', async () => {
+      const t = b.dataset.copy;
+      let ok = false;
+      try { await navigator.clipboard.writeText(t); ok = true; } catch (e) {
+        const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select(); try { ok = document.execCommand('copy'); } catch (e2) {} ta.remove();
+      }
+      b.textContent = ok ? 'Copiado' : 'Selecione e copie';
+      if (ok) b.dataset.ok = '';
+      setTimeout(() => { b.textContent = 'Copiar'; delete b.dataset.ok; }, 2200);
+    });
+  }
+}
+</script>
 </body>
 </html>
